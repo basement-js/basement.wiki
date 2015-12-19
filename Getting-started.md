@@ -1,1 +1,0 @@
-A nicely formatted guide should be put in place here once the alpha release is ready.
