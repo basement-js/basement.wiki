@@ -3,7 +3,7 @@ API
 
 #### HookCollection
 
-This is a simple way to keep track of and create new instances of [Hook](#hook). T
+This is a simple way to keep track of and create new instances of [Hook](#hook).
 
 #### HookCollection.get(name)
 > **Arguments**
