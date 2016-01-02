@@ -71,4 +71,4 @@ Core hooks
 | `Log` | `logData` | `logData.level` can be of any value defined by the person calling `log._(/* logData object */)` |
 | `LogDebug`<br>`LogInfo`<br>`LogNotice`<br>`LogWarning`<br>`LogError` | `logData` | `logData.level` is already known by the hook identifier |
 | `PluginLoaded` | `type`, `pluginRef` | `pluginRef` contains a reference to the plugin that was just loaded. To access a plugin's info, use `pluginRef.info` |
-| `DatabaseSaving` | `model`, `attrs`, `options` | `model` is a direct reference to the model at the time of saving. `attrs` is an object containing event attributes (such as key-value pairs when saving a model). `options` is an object containing event options. |
+| `DatabaseSaving` | `model`, `attrs`, `options` | `model` is a direct reference to the model at the time of saving.<br>`attrs` is an object containing event attributes (such as key-value pairs when saving a model).<br>`options` is an object containing event options. |
